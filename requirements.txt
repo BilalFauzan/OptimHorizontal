@@ -1,0 +1,5 @@
+streamlit
+xtgeo
+numpy
+pandas
+scipy
